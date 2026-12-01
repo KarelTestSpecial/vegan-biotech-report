@@ -1,7 +1,9 @@
 ---
-title: "Architecture Without Combustion: How Biomason’s Living Tiles Could Rewrite the Physics of Concrete"
 date: 2026-12-01
+featured_image: /images/longread_2026-12-01_en.png
 language: en
+title: 'Architecture Without Combustion: How Biomason’s Living Tiles Could Rewrite
+  the Physics of Concrete'
 ---
 
 # Architecture Without Combustion: How Biomason’s Living Tiles Could Rewrite the Physics of Concrete

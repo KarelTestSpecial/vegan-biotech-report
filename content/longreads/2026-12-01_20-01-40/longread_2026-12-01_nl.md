@@ -1,7 +1,9 @@
 ---
-title: "De oven uit, de reactor in: hoe gekweekte bouwmaterialen een industrie van acht procent wakker schudden"
 date: 2026-12-01
+featured_image: /images/longread_2026-12-01_nl.png
 language: nl
+title: 'De oven uit, de reactor in: hoe gekweekte bouwmaterialen een industrie van
+  acht procent wakker schudden'
 ---
 
 # De oven uit, de reactor in: hoe gekweekte bouwmaterialen een industrie van acht procent wakker schudden
