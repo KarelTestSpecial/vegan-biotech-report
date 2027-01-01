@@ -1,7 +1,9 @@
 ---
-title: "Voedsel zonder akkers: Hoe Solar Foods met Solein de Europese markt betreedt en eiwit uit CO₂ de toekomst kan kantelen"
 date: 2027-01-01
+featured_image: /images/longread_2027-01-01_nl.png
 language: nl
+title: 'Voedsel zonder akkers: Hoe Solar Foods met Solein de Europese markt betreedt
+  en eiwit uit CO₂ de toekomst kan kantelen'
 ---
 
 # Voedsel zonder akkers: Hoe Solar Foods met Solein de Europese markt betreedt en eiwit uit CO₂ de toekomst kan kantelen

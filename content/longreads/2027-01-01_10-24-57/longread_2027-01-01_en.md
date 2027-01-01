@@ -1,7 +1,9 @@
 ---
-title: "Harvesting the Atmosphere: Inside Solar Foods’ EU Breakthrough and the Dawn of Agriculture Without Land"
 date: 2027-01-01
+featured_image: /images/longread_2027-01-01_en.png
 language: en
+title: 'Harvesting the Atmosphere: Inside Solar Foods’ EU Breakthrough and the Dawn
+  of Agriculture Without Land'
 ---
 
 # Harvesting the Atmosphere: Inside Solar Foods’ EU Breakthrough and the Dawn of Agriculture Without Land
